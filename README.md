@@ -4,10 +4,13 @@
 
 ### Shallow Suppression and Deep Enhancement Network for General Ultrasound Image Segmentation
 
+<p align="center">
+  🎉🎆 <b>S²DENet has been accepted by Medical Image Analysis (MedIA)!</b> 🎆🎉
+</p>
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-1.13%2B-EE4C2C.svg?logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![Journal](https://img.shields.io/badge/Medical%20Image%20Analysis-in%20press-success.svg)](#citation)
 
 **0.05M params · 0.77G MACs · 81+ FPS · SOTA on 9/10 public ultrasound datasets**
 
